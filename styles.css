@@ -1,4 +1,4 @@
-/* SnapRescue — warm editorial (July 2026 reskin)
+/* MemoriesRescue — warm editorial (July 2026 reskin)
    Clean off-white ground, Erode display serif, deep sunset accent, film grain. */
 
 :root {
@@ -369,6 +369,23 @@ footer { padding: 56px 0 40px; border-top: 1px solid var(--line); margin-top: 40
   .nav-links { gap: 8px; flex: 1; min-width: 0; justify-content: flex-end; }
   .logo { font-size: 17px; flex-shrink: 0; }
   .nav-cta { padding: 8px 12px; font-size: 13px; min-width: 0; overflow: hidden; text-overflow: ellipsis; display: inline-block; white-space: nowrap; }
+}
+
+/* MemoriesRescue is four letters longer than the old name, which pushed the
+   Get it free button into an ellipsis on 360px phones. Shrink the logo a bit and
+   drop the theme toggle on small screens (people keep whichever theme they had). */
+@media (max-width: 400px) {
+  .logo { font-size: 16px; gap: 6px; }
+  .logo .mark { width: 24px; height: 24px; border-radius: 7px; }
+  .theme-btn { display: none; }
+  .lang-btn .chev { display: none; }
+  .nav-links { gap: 6px; }
+  .nav-cta { padding: 8px 10px; }
+}
+@media (max-width: 340px) {
+  .logo { font-size: 15px; }
+  .nav-links { gap: 4px; }
+  .nav-cta { padding: 7px 9px; font-size: 12px; }
 }
 
 /* ═══════════════════════════════════════════════════════════════

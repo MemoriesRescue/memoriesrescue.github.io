@@ -13,7 +13,7 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your SnapRescue licence</title>
+<title>Your MemoriesRescue licence</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.ico" sizes="32x32">
@@ -45,7 +45,7 @@
   <div class="card">
     <div class="check">✓</div>
     <h1>Payment received</h1>
-    <p>Thanks for buying SnapRescue. Here's your licence key. Copy it somewhere safe before you close this page.</p>
+    <p>Thanks for buying MemoriesRescue. Here's your licence key. Copy it somewhere safe before you close this page.</p>
 
     <div class="keybox">
       <div class="label">Your licence key</div>
@@ -56,7 +56,7 @@
     <div class="steps-mini">
       <strong style="font-family:'Erode',Georgia,serif">Activate it:</strong>
       <ol style="padding-left:18px;margin-top:8px">
-        <li>Open SnapRescue and click the <b>“Free”</b> badge in the top-right corner.</li>
+        <li>Open MemoriesRescue and click the <b>“Free”</b> badge in the top-right corner.</li>
         <li>Under <b>“already bought?”</b>, paste the key above and hit <b>Activate</b>.</li>
         <li>That's it, unlimited exports unlocked forever.</li>
       </ol>
@@ -69,7 +69,7 @@
       <p style="margin-top:8px">Send them the code <b id="friend-code">MEMORIES20</b>. It takes 20% off at card checkout, where it says "Add promotion code". Valid until 12 March 2027.</p>
       <button class="btn btn-ghost copy-btn" id="copy-friend">Copy code</button>
     </div>
-    <p style="margin-top:18px"><a href="index.html" class="btn btn-primary">Back to SnapRescue</a></p>
+    <p style="margin-top:18px"><a href="index.html" class="btn btn-primary">Back to MemoriesRescue</a></p>
   </div>
 </div>
 
@@ -107,7 +107,7 @@
       const tid = Array.from(new Uint8Array(buf)).slice(0, 8).map(b => b.toString(16).padStart(2, "0")).join("");
       if (localStorage.getItem("sr_p_" + tid)) return;
       gtag("event", "purchase", { transaction_id: tid, value: 9.99, currency: "USD",
-        items: [{ item_id: "snaprescue-full", item_name: "SnapRescue full version", price: 9.99, quantity: 1 }] });
+        items: [{ item_id: "snaprescue-full", item_name: "MemoriesRescue full version", price: 9.99, quantity: 1 }] });
       localStorage.setItem("sr_p_" + tid, "1");
     } catch (e) {}
   }

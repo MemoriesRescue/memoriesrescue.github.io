@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://snaprescue.app/sitemap.xml
+Sitemap: https://memoriesrescue.github.io/sitemap.xml
