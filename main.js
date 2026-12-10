@@ -5,13 +5,13 @@ const CONFIG = {
   // Public URL of your licence server (the dedicated container).
   LICENSE_API: "https://snaprescue-license.tail28b3e2.ts.net",
   // Direct download link to the Windows build (e.g. a GitHub Release asset).
-  DOWNLOAD_URL: "https://github.com/SnapRescue/snaprescue.github.io/releases/download/v1.0.0/SnapRescue-Setup.exe",
+  DOWNLOAD_URL: "https://github.com/MemoriesRescue/memoriesrescue.github.io/releases/latest/download/MemoriesRescue-Setup.exe",
   // macOS builds: Apple Silicon (arm64) and Intel (x86_64).
-  DOWNLOAD_URL_MAC: "https://github.com/SnapRescue/snaprescue.github.io/releases/download/v1.0.0/SnapRescue-mac-arm64.dmg",
-  DOWNLOAD_URL_MAC_INTEL: "https://github.com/SnapRescue/snaprescue.github.io/releases/download/v1.0.0/SnapRescue-mac-intel.dmg",
+  DOWNLOAD_URL_MAC: "https://github.com/MemoriesRescue/memoriesrescue.github.io/releases/latest/download/MemoriesRescue-mac-arm64.dmg",
+  DOWNLOAD_URL_MAC_INTEL: "https://github.com/MemoriesRescue/memoriesrescue.github.io/releases/latest/download/MemoriesRescue-mac-intel.dmg",
   // Android: sideloaded APK served from this site (not the Play Store).
   // Cache-bust token: bump on every new APK so phones don't re-serve a stale (cached) build.
-  DOWNLOAD_URL_ANDROID: "https://memoriesrescue.github.io/download/SnapRescue-android.apk?v=20261006a",
+  DOWNLOAD_URL_ANDROID: "https://memoriesrescue.github.io/download/MemoriesRescue-android.apk?v=20261210a",
 };
 
 // ── Analytics events (GA4) ──────────────────────────────────
