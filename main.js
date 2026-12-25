@@ -11,7 +11,7 @@ const CONFIG = {
   DOWNLOAD_URL_MAC_INTEL: "https://github.com/MemoriesRescue/memoriesrescue.github.io/releases/latest/download/MemoriesRescue-mac-intel.dmg",
   // Android: sideloaded APK served from this site (not the Play Store).
   // Cache-bust token: bump on every new APK so phones don't re-serve a stale (cached) build.
-  DOWNLOAD_URL_ANDROID: "https://memoriesrescue.github.io/download/MemoriesRescue-android.apk?v=20261210a",
+  DOWNLOAD_URL_ANDROID: "https://memoriesrescue.github.io/download/MemoriesRescue-android.apk?v=20261225a",
 };
 
 // ── Analytics events (GA4) ──────────────────────────────────
